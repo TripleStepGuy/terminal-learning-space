@@ -3,7 +3,7 @@
 Tick a box by changing `[ ]` to `[x]`.
 
 ## Lessons
-- [ ] 00 – What is the terminal?
+- [x] 00 – What is the terminal?
 - [ ] 01 – Navigating folders
 - [ ] 02 – Making and removing files and folders
 - [ ] 03 – Copying, moving, renaming
