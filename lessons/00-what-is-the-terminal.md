@@ -19,6 +19,16 @@ Why bother?
 | **Command** | One instruction you type, like `pwd`. |
 | **Prompt** | The text the shell shows when it's waiting for you to type. |
 
+> ⚠️ **How to read the command boxes in these lessons**
+> Commands are written between lines of three backticks, like this:
+> ````
+> ```bash
+> whoami
+> ```
+> ````
+> Type **only the lines in between**, which here is just `whoami`. The backticks and the word after them (`bash` or `powershell`) are labels that say which shell the command is for. They aren't part of the command.
+> If you type `bash whoami`, bash tries to run `whoami` as a script and fails with `cannot execute binary file`.
+
 ---
 
 ## 🐧 Linux (bash)
