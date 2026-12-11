@@ -4,7 +4,7 @@ Tick a box by changing `[ ]` to `[x]`.
 
 ## Lessons
 - [x] 00 – What is the terminal?
-- [ ] 01 – Navigating folders
+- [x] 01 – Navigating folders
 - [ ] 02 – Making and removing files and folders
 - [ ] 03 – Copying, moving, renaming
 - [ ] 04 – Reading files and getting help
